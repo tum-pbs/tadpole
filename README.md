@@ -65,7 +65,8 @@ pip install git+https://github.com/tum-pbs/tadpole
 ```
 ### Tutorials
 1. [Load models and pre-trained weights](https://github.com/tum-pbs/tadpole/blob/main/tutorials/load_and_run.ipynb)
-2. Run online learning framework (to be added).
+2. [Tricks for faster training and inference](https://github.com/tum-pbs/tadpole/blob/main/tutorials/tricks.ipynb)
+3. Run online learning framework (to be added).
 
 ## Additional Info
 This project is part of the physics-based deep learning topic in [**Physics-based Simulation group**](https://ge.in.tum.de/) at TUM.
