@@ -4,8 +4,11 @@
 </h1>
 <h4 align="center">Autoencoders as Foundation Models for 3D PDEs with Online Learning</h4>
 <p align="center">
+<a href="https://neurips.cc/virtual/2026/loc/paris/poster/149126">
+  <img src="https://img.shields.io/badge/NeurIPS-2026-5B3F91" alt="Tadpole at NeurIPS 2026"/>
+</a>
 <a href="https://tum-pbs.github.io/tadpole/">
-  <img src="https://img.shields.io/badge/Page-tum--pbs.github.io%2Ftadpole%2F-8A2BE2?logo=firefox" alt="Website"/>
+  <img src="https://img.shields.io/badge/Page-tum--pbs.github.io%2Ftadpole%2F-f4f0e7?logo=firefox" alt="Website"/>
 </a>
 <a href="https://arxiv.org/abs/2605.15284">
   <img src="https://img.shields.io/badge/arXiv-2605.15284-b31b1b?logo=arxiv" alt="Read on arXiv"/>
@@ -17,7 +20,7 @@
   <img src="https://img.shields.io/badge/Slides-tadpole_slides.pdf-007C3C?logo=libreofficeimpress" alt="Download slides"/>
 </a>
 <a href="https://github.com/tum-pbs/tadpole/blob/main/docs/assets/pdf/tadpole_poster.pdf">
-  <img src="https://img.shields.io/badge/Poster-/tadpole_poster.pdf-0E85CD?logo=inkscape" alt="Download poster"/>
+  <img src="https://img.shields.io/badge/Poster-tadpole_poster.pdf-0E85CD?logo=inkscape" alt="Download poster"/>
 </a>
 </p>
 <img src="assets/images/reconstruction_vis_example_github.svg"/>
