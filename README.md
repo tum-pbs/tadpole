@@ -16,10 +16,10 @@
 <a href="https://huggingface.co/thuerey-group/tadpole">
   <img src="https://img.shields.io/badge/Huggingface-thuerey--group%2Ftadpole%2F-FFD21E?logo=huggingface" alt="Pretrained weights on Hugging face"/>
 </a>
-<a href="https://github.com/tum-pbs/tadpole/blob/main/docs/assets/pdf/tadpole_slides.pdf">
+<a href="https://github.com/tum-pbs/tadpole/blob/main/assets/pdf/tadpole_slides.pdf">
   <img src="https://img.shields.io/badge/Slides-tadpole_slides.pdf-007C3C?logo=libreofficeimpress" alt="Download slides"/>
 </a>
-<a href="https://github.com/tum-pbs/tadpole/blob/main/docs/assets/pdf/tadpole_poster.pdf">
+<a href="https://github.com/tum-pbs/tadpole/blob/main/assets/pdf/tadpole_poster.pdf">
   <img src="https://img.shields.io/badge/Poster-tadpole_poster.pdf-0E85CD?logo=inkscape" alt="Download poster"/>
 </a>
 </p>
